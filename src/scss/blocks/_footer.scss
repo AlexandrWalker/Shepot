@@ -23,7 +23,6 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    align-items: center;
 
     @include dosm {
       padding-bottom: 6.3rem;
@@ -39,8 +38,8 @@
       }
 
       .logo {
-        max-width: 30.5rem;
-        height: 16.1rem;
+        max-width: 24.6rem;
+        height: 12.6rem;
       }
     }
 

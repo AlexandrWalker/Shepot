@@ -257,11 +257,7 @@
       z-index: 1;
 
       @include dosm {
-        width: 45rem;
-        height: 45rem;
-
-        top: 3rem;
-        z-index: 2;
+        display: none;
       }
     }
 
@@ -314,6 +310,7 @@
       height: 100%;
       padding: 0 0 3rem 0;
       border-radius: 0.8rem;
+      background: var(--block-gold-gradient);
       perspective: 1000px;
       transform-style: preserve-3d;
 
@@ -322,6 +319,30 @@
       @include dosm {
         gap: 4rem;
         padding: 0 3.5rem 5rem 3.5rem;
+      }
+
+      &::before {
+        content: "";
+        display: none;
+        width: 31.2rem;
+        height: 28.2rem;
+        border-radius: 0.8rem;
+        border: 0.05rem solid var(--cream-50);
+
+        position: absolute;
+        top: 3.5rem;
+        right: 3.5rem;
+        z-index: 1;
+
+        @include dosm {
+          display: block;
+          width: 45rem;
+          height: 45rem;
+
+          top: 1rem;
+          right: 1rem;
+          z-index: 2;
+        }
       }
     }
 
@@ -347,59 +368,60 @@
       text-align: center;
       text-decoration: underline !important;
       text-transform: uppercase;
-      color: var(--dark-purple);
+      color: var(--dark-purple-3);
 
       @include dosm {
         font-size: 2rem;
-        color: var(--gold);
       }
     }
 
     &-item {
-      // width: auto;
-      // height: 13rem;
-      // transform: translateZ(0);
-      // will-change: transform;
-
-      // position: absolute;
-
-      // @include dosm {
-      //   height: 18.3rem;
-      // }
-
-      // img {
-      //   max-width: none;
-      // }
-
-      width: 19rem;
-      height: auto;
+      width: auto;
+      height: 13rem;
       transform: translateZ(0);
       will-change: transform;
-      animation: float 4s ease-in-out infinite;
-      filter: drop-shadow(0px 37px 63.8px #643B08);
+      filter: drop-shadow(0px 37px 63.8px rgba(51, 32, 61, 0.68));
 
       position: absolute;
-      top: -3.5rem;
-      left: 6.3rem;
-      z-index: 1;
 
       @include dosm {
-        width: 29rem;
-        filter: drop-shadow(0px 37px 63.8px rgba(40, 25, 48, 0.64));
-
-        top: -8.2rem;
-        left: 5.7rem;
+        height: 18.3rem;
       }
 
       img {
-        max-width: 100%;
-        width: 100%;
-        height: auto;
-        object-fit: contain;
+        max-width: none;
       }
 
+      // width: 19rem;
+      // height: auto;
+      // transform: translateZ(0);
+      // will-change: transform;
+      // animation: float 4s ease-in-out infinite;
+      // filter: drop-shadow(0px 37px 63.8px #643B08);
+
+      // position: absolute;
+      // top: -3.5rem;
+      // left: 6.3rem;
+      // z-index: 1;
+
+      // @include dosm {
+      //   width: 29rem;
+      //   filter: drop-shadow(0px 37px 63.8px rgba(40, 25, 48, 0.64));
+
+      //   top: -8.2rem;
+      //   left: 5.7rem;
+      // }
+
+      // img {
+      //   max-width: 100%;
+      //   width: 100%;
+      //   height: auto;
+      //   object-fit: contain;
+      // }
+
       &--1 {
-        top: 2.78rem;
+        // top: 2.78rem;
+        top: 3.88rem;
         left: 8.9rem;
         z-index: 2;
 
@@ -415,7 +437,8 @@
       }
 
       &--2 {
-        top: 1.83rem;
+        // top: 1.83rem;
+        top: 2.93rem;
         left: 0.65rem;
         z-index: 1;
 

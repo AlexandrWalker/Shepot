@@ -20,10 +20,12 @@
             <source media="(max-width: 600px)" srcset="./../images/temp/hero-bg-mob.jpg">
             <img src="./../images/temp/hero-bg-desktop.jpg" alt="">
           </picture> -->
-          <video class="hero__bg-video hero__bg-video--desktop" autoplay loop muted playsinline disablepictureinpicture preload="auto">
+          <video class="hero__bg-video hero__bg-video--desktop" autoplay loop muted playsinline disablepictureinpicture
+            preload="auto">
             <source src="./video/bg.mp4" type="video/mp4">
           </video>
-          <video class="hero__bg-video hero__bg-video--mob" autoplay loop muted playsinline disablepictureinpicture preload="auto">
+          <video class="hero__bg-video hero__bg-video--mob" autoplay loop muted playsinline disablepictureinpicture
+            preload="auto">
             <source src="./video/bg-mob.mp4" type="video/mp4">
           </video>
         </div>
@@ -47,8 +49,19 @@
             <div class="hero__block">
               <div class="hero__block-inner">
                 <div class="hero__block-content">
-                  <div class="hero__block-item">
-                    <img src="./../images/temp/hero-block-cover.png" alt="">
+                  <div class="hero__block-item hero__block-item--1">
+                    <picture>
+                      <source media="(min-width: 601px)" srcset="./../images/temp/hero-ticket-1.png">
+                      <source media="(max-width: 600px)" srcset="./../images/temp/hero-ticket-mob-1.png">
+                      <img src="./../images/temp/hero-ticket-1.png" alt="">
+                    </picture>
+                  </div>
+                  <div class="hero__block-item hero__block-item--2">
+                    <picture>
+                      <source media="(min-width: 601px)" srcset="./../images/temp/hero-ticket-2.png">
+                      <source media="(max-width: 600px)" srcset="./../images/temp/hero-ticket-mob-2.png">
+                      <img src="./../images/temp/hero-ticket-2.png" alt="">
+                    </picture>
                   </div>
                   <a class="hero__block-link" href="#callback">
                     Забронировать столик
@@ -106,11 +119,12 @@
                   <div class="swiper-slide about__content-slide">
                     <div class="about__content-item">
                       <div class="about__content-title">
-                        Атмосферная обстановка
+                        Философия «Шёпота»
                       </div>
                       <div class="about__content-text">
-                        Авторский дизайн пространства, эстетика закрытого клуба, приглушенный свет и&nbsp;аура тайны
-                        создают идеальный фон для тех, кто ценит приватность и&nbsp;ускользающую красоту момента.
+                        Приватная гостиная для людей, умеющих ценить настоящее, отпускать прошлое и верить будущему.
+                        Здесь важна не громкость, а глубина искренних бесед, которые возвращают ощущение тепла и
+                        абсолютного покоя.
                       </div>
                     </div>
                   </div>
@@ -128,24 +142,23 @@
                   <div class="swiper-slide about__content-slide">
                     <div class="about__content-item">
                       <div class="about__content-title">
-                        Премиальные напитки
+                        Авторские коктейли
                       </div>
                       <div class="about__content-text">
-                        От&nbsp;коллекционных позиций до&nbsp;уникальных авторских миксов. Наша барная
-                        карта&nbsp;&mdash; это закрытая библиотека вкусов, доступная лишь тем, кто знает толк
-                        в&nbsp;подлинном качестве.
+                        Барная миксология здесь — живой отклик на ваши эмоции. Каждый коктейль создается под конкретное
+                        внутреннее состояние, будь то желание уединиться с мыслями после шумного дня или разделить
+                        глубокую беседу с близкими по духу людьми.
                       </div>
                     </div>
                   </div>
                   <div class="swiper-slide about__content-slide">
                     <div class="about__content-item">
                       <div class="about__content-title">
-                        Насыщенная событийная программа
+                        Афиша впечатлений
                       </div>
                       <div class="about__content-text">
-                        Погрузитесь в&nbsp;культуру &laquo;Шёпота&raquo;, где каждое событие уникально: предлагаем
-                        форматы событий для тех, кто ищет особенных впечатлений. Места доступны по&nbsp;предварительному
-                        бронированию.
+                        Со среды по субботу «Шёпот» оживает. Каждый вечер здесь наполнен особым смыслом, превращая
+                        камерное пространство в эпицентр утонченных событий.
                       </div>
                     </div>
                   </div>
@@ -157,6 +170,18 @@
                       <div class="about__content-text">
                         Идеальное пространство для переговоров, скрытых от&nbsp;посторонних глаз. Доверьте свои
                         пожелания метрдотелю, и&nbsp;мы&nbsp;создадим безупречный фон для принятия важных решений.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-slide about__content-slide">
+                    <div class="about__content-item">
+                      <div class="about__content-title">
+                        Атмосфера
+                      </div>
+                      <div class="about__content-text">
+                        Сюда хочется прийти артистам после спектаклей, звездам после концертов, мужчинам и женщинам
+                        после рабочего дня. Это пространство для кулуарных бесед, но без бытовой суеты: от вас —
+                        искреннее общение, обо всем остальном позаботимся мы.
                       </div>
                     </div>
                   </div>
@@ -210,6 +235,11 @@
                       <img src="./../images/temp/5.jpg" alt="">
                     </div>
                   </div>
+                  <div class="swiper-slide about__cover-slide">
+                    <div class="about__cover-img slide-img-wrapper">
+                      <img src="./../images/temp/5.jpg" alt="">
+                    </div>
+                  </div>
                 </div>
                 <div class="swiper-pagination about-swiper-pagination"></div>
               </div>
@@ -250,7 +280,7 @@
                       Элитарность
                     </div>
                     <div class="unique__item-text">
-                      Сюда не приходят случайно. Только для тех, кто разделяет ценности тихой роскоши
+                      Первый бар в Grand Autograph, эксклюзивное пространство премиального уровня
                     </div>
                   </div>
                 </div>
@@ -263,10 +293,10 @@
                   </div>
                   <div class="unique__item-content">
                     <div class="unique__item-title gradient-text">
-                      Авторская культура
+                      Авторская кухня
                     </div>
                     <div class="unique__item-text">
-                      Уникальные коктейли, созданные шеф-барменом
+                      Изысканная гастрономическая концепция
                     </div>
                   </div>
                 </div>
@@ -279,10 +309,10 @@
                   </div>
                   <div class="unique__item-content">
                     <div class="unique__item-title gradient-text">
-                      Премиальная персонализация
+                      Разнообразный досуг
                     </div>
                     <div class="unique__item-text">
-                      Каждый сотрудник знает вас в лицо и предвосхищает ожидания
+                      Тщательно составленная программа событий
                     </div>
                   </div>
                 </div>
@@ -549,20 +579,20 @@
               </div>
             </div>
             <div class="menu__btns">
-              <a class="menu__btn menu__btn--bar gradient-border" data-fancybox href="./../images/temp/menu-cover-1.jpg"
-                data-caption="Барное меню">
+              <a class="menu__btn menu__btn--main gradient-border" data-fancybox
+                href="./../images/temp/menu-cover-2.jpg" data-caption="Основное меню">
                 <div class="menu__btn-text">
-                  Барное меню
+                  Основное меню
                 </div>
                 <i class="icon-chevron-right"></i>
                 <div class="menu__btn-img">
                   <img src="./../images/icon/file.svg" alt="">
                 </div>
               </a>
-              <a class="menu__btn menu__btn--main gradient-border" data-fancybox
-                href="./../images/temp/menu-cover-2.jpg" data-caption="Основное меню">
+              <a class="menu__btn menu__btn--bar gradient-border" data-fancybox href="./../images/temp/menu-cover-1.jpg"
+                data-caption="Барное меню">
                 <div class="menu__btn-text">
-                  Основное меню
+                  Барное меню
                 </div>
                 <i class="icon-chevron-right"></i>
                 <div class="menu__btn-img">
