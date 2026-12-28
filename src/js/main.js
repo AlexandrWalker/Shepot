@@ -42,6 +42,14 @@ document.addEventListener('DOMContentLoaded', () => {
   //=include modules/_fancybox.js
   //=include modules/_verified.js
 
+  //PDF.js
+
+  //=include modules/_pdf.js
+
+  // Ленивая загрузка фонового видео в Hero + автопауза при скролле
+
+  //=include modules/_video.js
+
   window.addEventListener('resize', function () { ScrollTrigger.update() });
 
   //=include modules/_cookie.js

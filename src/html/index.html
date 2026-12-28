@@ -15,19 +15,19 @@
 
       <section class="hero">
         <div class="hero__bg">
-          <!-- <picture>
-            <source media="(min-width: 601px)" srcset="./../images/temp/hero-bg-desktop.jpg">
-            <source media="(max-width: 600px)" srcset="./../images/temp/hero-bg-mob.jpg">
-            <img src="./../images/temp/hero-bg-desktop.jpg" alt="">
-          </picture> -->
-          <video class="hero__bg-video hero__bg-video--desktop" autoplay loop muted playsinline disablepictureinpicture
-            preload="auto">
-            <source src="./video/bg.mp4" type="video/mp4">
-          </video>
-          <video class="hero__bg-video hero__bg-video--mob" autoplay loop muted playsinline disablepictureinpicture
-            preload="auto">
-            <source src="./video/bg-mob.mp4" type="video/mp4">
-          </video>
+          <video 
+            class="hero__bg-video" 
+            data-src-desktop="./video/bg.mp4" 
+            data-src-mob="./video/bg-mob.mp4"
+            data-poster-desktop="./images/temp/poster-desktop.png"
+            data-poster-mob="./images/temp/poster-mob.png"
+            autoplay 
+            loop 
+            muted 
+            playsinline 
+            disablepictureinpicture 
+            preload="none"
+          ></video>
         </div>
 
         <div class="container hero__container">
@@ -579,25 +579,23 @@
               </div>
             </div>
             <div class="menu__btns">
-              <a class="menu__btn menu__btn--main gradient-border" data-fancybox
-                href="./../images/temp/menu-cover-2.jpg" data-caption="Основное меню">
-                <div class="menu__btn-text">
+              <a href="./docs/menu-main.pdf" class="menu__btn menu__btn--main gradient-border js-pdf-modal">
+                <span class="menu__btn-text">
                   Основное меню
-                </div>
+                </span>
                 <i class="icon-chevron-right"></i>
-                <div class="menu__btn-img">
+                <span class="menu__btn-img">
                   <img src="./../images/icon/file.svg" alt="">
-                </div>
+                </span>
               </a>
-              <a class="menu__btn menu__btn--bar gradient-border" data-fancybox href="./../images/temp/menu-cover-1.jpg"
-                data-caption="Барное меню">
-                <div class="menu__btn-text">
+              <a href="./docs/menu-bar.pdf" class="menu__btn menu__btn--bar gradient-border js-pdf-modal">
+                <span class="menu__btn-text">
                   Барное меню
-                </div>
+                </span>
                 <i class="icon-chevron-right"></i>
-                <div class="menu__btn-img">
+                <span class="menu__btn-img">
                   <img src="./../images/icon/file.svg" alt="">
-                </div>
+                </span>
               </a>
             </div>
             <div class="menu__cover anim-parallax">
@@ -636,7 +634,7 @@
                           01.11.2027
                         </div>
                         <div class="afisha__item-title gradient-text">
-                          коньячнчый вечер
+                          коньячный вечер
                         </div>
                         <div class="afisha__item-text">
                           для самых искушенных
