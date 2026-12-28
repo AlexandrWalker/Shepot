@@ -5,6 +5,11 @@
     const trigger = e.target.closest('[data-popup]');
 
     if (trigger) {
+      const afishaSlide = trigger.closest('.afisha__slide');
+      if (afishaSlide && !afishaSlide.classList.contains('swiper-slide-active')) {
+        return;
+      }
+
       e.preventDefault();
 
       const popupId = trigger.getAttribute('data-popup');
