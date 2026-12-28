@@ -217,7 +217,9 @@ body {
   --white-50: #FFFFFF80;
   --black: #000000;
   --dark-purple: #33203D;
+  --dark-purple-30: #33203D4D;
   --dark-purple-40: #33203D66;
+  --dark-purple-50: rgba(51, 32, 61, 0.5);
   --dark-purple-2: #160E1B;
   --dark-purple-2-80: rgba(22, 14, 27, 0.8);
   --dark-purple-3: #281930;
@@ -2783,6 +2785,11 @@ html.with-fancybox body.hide-scrollbar {
 
 .afisha .swiper-wrapper {
   z-index: 2;
+  pointer-events: none;
+}
+
+.afisha .swiper-slide {
+  pointer-events: all;
 }
 
 .afisha .swiper [class^=swiper-button-],
@@ -2818,7 +2825,7 @@ html.with-fancybox body.hide-scrollbar {
   overflow: hidden;
   opacity: 0.5;
   transition: opacity 0.3s ease;
-  filter: drop-shadow(0px 37px 63.8px #281930);
+  box-shadow: 0px 37px 63.8px #281930;
   position: relative;
 }
 
@@ -2829,6 +2836,7 @@ html.with-fancybox body.hide-scrollbar {
 .afisha__item-content {
   display: flex;
   flex-direction: column;
+  transform: translateZ(1px);
   position: relative;
   z-index: 2;
 }
@@ -2863,7 +2871,6 @@ html.with-fancybox body.hide-scrollbar {
 .afisha__item-cover {
   width: 100%;
   height: 100%;
-  will-change: transform;
   position: absolute;
   top: 0;
   left: 0;
@@ -2875,8 +2882,6 @@ html.with-fancybox body.hide-scrollbar {
   height: 100%;
   -o-object-fit: cover;
   object-fit: cover;
-  transition: transform 0.5s linear;
-  will-change: transform;
 }
 
 .callback {
@@ -3221,7 +3226,7 @@ html.with-fancybox body.hide-scrollbar {
   display: block;
   width: 100%;
   height: 100%;
-  background: rgba(51, 32, 61, 0.3);
+  background: var(--dark-purple-50);
   mix-blend-mode: normal;
   pointer-events: none;
   position: absolute;
@@ -3419,6 +3424,7 @@ html.with-fancybox body.hide-scrollbar {
   height: 28.2rem;
   border-radius: 0.8rem;
   border: 0.05rem solid var(--cream-50);
+  pointer-events: none;
   position: absolute;
   top: 3.5rem;
   right: 3.5rem;
@@ -4351,6 +4357,11 @@ html.with-fancybox body.hide-scrollbar {
 
   .afisha__item-text {
     font-size: 2rem;
+  }
+
+  .afisha__item-cover img {
+    transition: transform 0.5s linear;
+    will-change: transform;
   }
 
   .callback__cover {

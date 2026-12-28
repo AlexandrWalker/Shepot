@@ -1192,43 +1192,51 @@ document.addEventListener('DOMContentLoaded', () => {
 
   
 
-    container.addEventListener('mousedown', e => {
-
-      if (e.button !== 0) return;
-
-      swipeStart(e.clientX);
-
-    }, { passive: true });
+    const swipeTargets = [container, contentContainer].filter(Boolean);
 
   
 
-    window.addEventListener('mouseup', e => {
+    swipeTargets.forEach((target) => {
+
+      target.addEventListener('mousedown', (e) => {
+
+        if (e.button !== 0) return;
+
+        swipeStart(e.clientX);
+
+      }, { passive: true });
+
+  
+
+      target.addEventListener('touchstart', (e) => {
+
+        if (e.touches && e.touches[0]) {
+
+          swipeStart(e.touches[0].clientX);
+
+        }
+
+      }, { passive: true });
+
+  
+
+      target.addEventListener('touchend', (e) => {
+
+        if (e.changedTouches && e.changedTouches[0]) {
+
+          swipeEnd(e.changedTouches[0].clientX);
+
+        }
+
+      }, { passive: true });
+
+    });
+
+  
+
+    window.addEventListener('mouseup', (e) => {
 
       swipeEnd(e.clientX);
-
-    }, { passive: true });
-
-  
-
-    container.addEventListener('touchstart', e => {
-
-      if (e.touches && e.touches[0]) {
-
-        swipeStart(e.touches[0].clientX);
-
-      }
-
-    }, { passive: true });
-
-  
-
-    container.addEventListener('touchend', e => {
-
-      if (e.changedTouches && e.changedTouches[0]) {
-
-        swipeEnd(e.changedTouches[0].clientX);
-
-      }
 
     }, { passive: true });
 
@@ -1672,6 +1680,16 @@ document.addEventListener('DOMContentLoaded', () => {
   
 
       if (trigger) {
+
+        const afishaSlide = trigger.closest('.afisha__slide');
+
+        if (afishaSlide && !afishaSlide.classList.contains('swiper-slide-active')) {
+
+          return;
+
+        }
+
+  
 
         e.preventDefault();
 
